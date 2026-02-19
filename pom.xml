@@ -35,9 +35,9 @@
         <module>bt-core</module>
         <module>bt-http-tracker-client</module>
         <module>bt-dht</module>
-        <module>bt-upnp</module>
+        <!-- <module>bt-upnp</module> -->
         <module>bt-tests</module>
-        <module>bt-cli</module>
+        <!-- <module>bt-cli</module> -->
         <module>examples</module>
         <module>jacoco-report</module>
     </modules>
